@@ -1,7 +1,3 @@
-Welcome to the Tilde wiki!
-
-## Dev team guide 
-
 There are a few conventions in play on our team. For now we are keeping things simple. Stuff is likely to change as the team grows.
 
 ### Rocketchat 
