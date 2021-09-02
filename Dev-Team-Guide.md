@@ -3,6 +3,8 @@ There are a few conventions in play on our team. For now we are keeping things s
 ### Rocketchat 
 
 We have a channel. Please use it. If you have any technical difficulties or questions ask there, there are a bunch of people who can help.
+http://rocketchat.umuzi.org/group/tilde-dev-team
+If you dont have access to the channel, PM Sheena 
 
 ### Issues
 
@@ -21,13 +23,13 @@ For now the team is small and there are too many other meetings going on. So we 
 
 On Rocketchat there will be a message posted that just says "Sprint Plan: 2 September" or something similar. This will happen on Tuesday morning since the Education sprint plan happens on a Monday afternoon. Please respond to the message ASAP. You can also post the "Sprint Plan" message yourself if it isn't there when you need it.
 
-Each team member should add a response to that message saying what Tilde dev work they intend to do for the week. Please be descriptive, if you just list issue numbers it's painful for people to know what you mean. If people get into the habit of posting user-unfriendly messages then we will need to start scheduling more meetings.
+Each team member should add a response to that message saying what Tilde dev work they intend to do for the week. Please be descriptive, if you just list issue numbers it's painful for people to know what you mean. If people get into the habit of posting user-UNfriendly messages then we will need to start scheduling more meetings.
 
 Please read each other's plans and make sure they make sense to you. Please discuss if anything seems amiss. We are a team.
 
 #### Daily standup
 
-On Rocketchat there will be a message that says "Standup" or something like that. Please respond with a message that describes your dev tasks ASAP. Please dont go into detail on your education tasks. Let's keep the signal to noise ratio healthy. Please answer the following questions:
+On Rocketchat there will be a message that says "Standup" or something like that. Please respond with a message that describes your dev tasks ASAP. Please dont go into detail on your education tasks. Let's keep the signal to noise ratio healthy. Please answer the following questions each day:
 
 1. What did you do since last standup
 2. What do you plan to do before the next standup 
@@ -38,8 +40,7 @@ eg:
 1. made a PR for #123 - user profile page skeleton. 
 Reviewed Tshepos PR for #154 - Review response modal
 Had a PP session with Mpho to help with onboarding
-2. Start working on #156 - blah blah
-More pairing with Mpho
+2. No dev. Working on education tasks
 3. I think there is a dependency between 154 (review response modal) and 172 (something else). Tshepo and Greg should chat and make sure they aren't double-devving
 ```
 
